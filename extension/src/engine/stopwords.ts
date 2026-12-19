@@ -1,0 +1,10 @@
+export const STOPWORDS = new Set<string>(`a an the and or but if then than so because as of to in on at by for with from into onto over under about after before between during through without within upon
+this that these those it its it's they them their theirs we us our ours you your yours he him his she her hers i me my mine who whom whose which what when where why how
+is am are was were be been being have has had having do does did done doing will would shall should can could may might must ought
+not no nor so too very just also only even still yet already ever never always often sometimes usually again once here there now then thus hence therefore however although though while whereas whether
+all any both each either neither every few many much more most other another some such own same
+one two three four five six seven eight nine ten first second third next last
+up down out off away back again further
+get got put set let make made take took give gave go went come came see saw look looking know knew think thought say said tell told ask asked use used find found want wanted need needed try tried keep kept leave left feel felt seem seemed become became mean meant show showed hear heard play played run ran move moved live lived believe believed hold held bring brought happen happened write wrote provide sit stand lose pay meet include continue learn change lead understand watch follow stop create speak read allow add spend grow open walk win offer remember love consider appear buy wait serve die send expect build stay fall cut reach kill remain suggest raise pass sell require report decide pull return explain hope develop carry break receive agree support hit produce eat cover catch draw choose cause point listen realize place close involve increase reduce`.split(/\s+/));
+
+export const ABBREVIATIONS = ['mr', 'mrs', 'ms', 'dr', 'prof', 'sr', 'jr', 'st', 'vs', 'etc', 'inc', 'ltd', 'co', 'corp', 'no', 'fig', 'eg', 'ie', 'u.s', 'u.k', 'e.g', 'i.e', 'a.m', 'p.m', 'gen', 'sen', 'rep', 'gov', 'jan', 'feb', 'mar', 'apr', 'jun', 'jul', 'aug', 'sep', 'sept', 'oct', 'nov', 'dec'];

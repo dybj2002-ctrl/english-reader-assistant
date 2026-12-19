@@ -1,0 +1,50 @@
+[package]
+name = "english-reader"
+version = "0.1.0"
+description = "外刊学习助手桌面端"
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "english_reader_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[features]
+# Tauri 约定：release 构建必须启用此 feature，否则前端资源不嵌入 exe，
+# 运行时会去连 devUrl(http://localhost:5173) 导致窗口"localhost 拒绝连接"。
+# scripts/build-exe.ps1 已带上 --features custom-protocol。
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+axum = "0.7"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "sync", "time"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+r2d2 = "0.8"
+r2d2_sqlite = "0.25"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+rand = "0.8"
+base64 = "0.22"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+keyring = { version = "3", features = ["windows-native"] }
+chrono = { version = "0.4", features = ["serde"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = "0.2"
+uuid = { version = "1", features = ["v4"] }
+thiserror = "2"
+anyhow = "1"
+parking_lot = "0.12"
+url = "2"
+regex = "1"
+unicode-normalization = "0.1"
+
+[profile.release]
+strip = true
+lto = "thin"
+codegen-units = 1

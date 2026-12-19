@@ -1,0 +1,9 @@
+{
+  "totalForgetGte": 3,
+  "consecutiveForgetGte": 2,
+  "masteryLte": 20,
+  "masteryReviewCountGte": 3,
+  "clearConsecutiveGoodGte": 2,
+  "clearMasteryGte": 60,
+  "muteDays": 7
+}

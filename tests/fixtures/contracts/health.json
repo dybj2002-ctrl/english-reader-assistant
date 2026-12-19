@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "contract": "GET /v1/health — docs/02 §5.3",
+    "httpStatus": 200,
+    "note": "握手契约：扩展版本低于 minExtensionVersion 或主版本不符时停止提交"
+  },
+  "request": { "method": "GET", "path": "/v1/health", "headers": { "x-er-client": "ext/0.1.0", "origin": "chrome-extension://<id>" } },
+  "response": {
+    "ok": true,
+    "data": {
+      "apiVersion": "1.0",
+      "appVersion": "0.1.0",
+      "minExtensionVersion": "0.1.0",
+      "paired": true,
+      "serverTime": "2026-12-17T21:04:05+08:00"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "contract": "POST /v1/mutations — docs/02 §5.3 白名单设置回写",
+    "op": "setting.set",
+    "httpStatus": 200,
+    "source": "desktop/src-tauri/src/services.rs::apply_mutation (MUTATION_SETTING_WHITELIST)",
+    "note": "仅 level.current / annotation.density / annotation.boldMode 可写；写入后 bump_snapshot_seq 让扩展下次快照拿到新值"
+  },
+  "request": {
+    "clientId": "c_7f3a1b2e",
+    "mutations": [
+      {
+        "mutationId": "d3c2f1a8-1234-4f0a-9f0e-1a2b3c4d5e6f",
+        "op": "setting.set",
+        "capturedAt": "2026-12-17T21:07:10+08:00",
+        "payload": { "key": "annotation.density", "value": "light" }
+      }
+    ]
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "results": [
+        {
+          "mutationId": "d3c2f1a8-1234-4f0a-9f0e-1a2b3c4d5e6f",
+          "ok": true,
+          "code": "ER-0000",
+          "data": { "key": "annotation.density", "value": "light" }
+        }
+      ]
+    }
+  },
+  "invalid": {
+    "request": {
+      "clientId": "c_7f3a1b2e",
+      "mutations": [
+        { "mutationId": "d3c2f1a9-1234-4f0a-9f0e-1a2b3c4d5e6f", "op": "setting.set", "capturedAt": "2026-12-17T21:07:11+08:00", "payload": { "key": "ai.baseUrl", "value": "https://evil.example" } }
+      ]
+    },
+    "response": {
+      "ok": true,
+      "data": {
+        "results": [
+          { "mutationId": "d3c2f1a9-1234-4f0a-9f0e-1a2b3c4d5e6f", "ok": false, "code": "ER-1007", "message": "该设置项不允许由扩展修改" }
+        ]
+      }
+    }
+  }
+}

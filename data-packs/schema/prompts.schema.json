@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "er.pack.prompts",
+  "title": "PromptsPack",
+  "type": "object",
+  "required": ["wordMeaning", "sentenceStructure"],
+  "properties": {
+    "wordMeaning": {
+      "type": "object",
+      "required": ["promptVersion", "content", "params"],
+      "properties": {
+        "promptVersion": { "type": "string" },
+        "content": { "type": "string" },
+        "params": { "type": "object", "required": ["temperature", "maxTokens", "outputSchemaId"] },
+        "responseSchema": {
+          "type": "object",
+          "$id": "er.ai.wordMeaningResponse",
+          "required": ["items"],
+          "properties": {
+            "items": {
+              "type": "array", "minItems": 0, "maxItems": 50,
+              "items": {
+                "type": "object", "required": ["lemma", "meaningZh"],
+                "properties": {
+                  "lemma": { "type": "string", "minLength": 1, "maxLength": 80 },
+                  "ipa": { "type": "string", "maxLength": 60 },
+                  "pos": { "type": "string", "maxLength": 12 },
+                  "meaningZh": { "type": "string", "minLength": 1, "maxLength": 40 },
+                  "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sentenceStructure": {
+      "type": "object",
+      "required": ["promptVersion", "content", "params"],
+      "properties": {
+        "promptVersion": { "type": "string" },
+        "content": { "type": "string" },
+        "params": { "type": "object", "required": ["temperature", "maxTokens", "outputSchemaId"] },
+        "responseSchema": {
+          "type": "object",
+          "$id": "er.ai.sentenceStructureResponse",
+          "required": ["spine", "clauses", "modifiers", "notes", "tags"],
+          "properties": {
+            "spine": { "type": "string", "maxLength": 200 },
+            "clauses": { "type": "array", "maxItems": 8, "items": { "type": "object", "required": ["type", "text", "note"] } },
+            "modifiers": { "type": "array", "items": { "type": "object", "required": ["text", "target", "note"] } },
+            "notes": { "type": "array", "maxItems": 3, "items": { "type": "string" } },
+            "tags": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    }
+  }
+}

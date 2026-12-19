@@ -1,0 +1,38 @@
+{
+  "channels": [
+    {
+      "id": "google-gtx",
+      "displayName": "Google 翻译（网页版接口）",
+      "type": "google-gtx",
+      "endpoint": "https://translate.googleapis.com/translate_a/single",
+      "method": "GET",
+      "enabled": true,
+      "priority": 1,
+      "maxCharsPerRequest": 1800,
+      "maxItemsPerRequest": 8,
+      "timeoutMs": 8000,
+      "notes": "非官方接口，可能限流（429/403）或返回结构变更；仅提交待译文本片段，不发送 URL 与学习数据。"
+    },
+    {
+      "id": "ms-edge-free",
+      "displayName": "Microsoft Edge 翻译（备用）",
+      "type": "ms-edge-free",
+      "authEndpoint": "https://edge.microsoft.com/translate/auth",
+      "endpoint": "https://api-edge.cognitive.microsofttranslator.com/translate?api-version=3.0",
+      "method": "POST",
+      "enabled": true,
+      "priority": 2,
+      "tokenTtlMs": 480000,
+      "maxCharsPerRequest": 4500,
+      "maxItemsPerRequest": 20,
+      "timeoutMs": 8000,
+      "notes": "非官方/灰区端点，需短时 token（缓存 8 分钟）；仅提交待译文本片段。"
+    }
+  ],
+  "defaultOrder": ["google-gtx", "ms-edge-free"],
+  "retry": { "maxRetries": 1, "backoffMs": [500, 2000], "maxBackoffMs": 4000 },
+  "breaker": { "initialCooldownSec": 5, "maxCooldownSec": 300, "multiplier": 2, "coolingToLongerSec": 60 },
+  "rate": { "maxPerDomain": 2, "maxGlobal": 3, "minIntervalMs": 120 },
+  "batch": { "maxItems": 8, "maxChars": 1800, "minTextChars": 20 },
+  "cache": { "ttlDays": 30, "maxEntries": 50000, "maxBytes": 52428800, "evictToRatio": 0.9 }
+}

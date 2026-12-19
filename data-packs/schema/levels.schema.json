@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "er.pack.levels",
+  "title": "LevelsPack",
+  "type": "object",
+  "required": ["packVersion", "schemaVersion", "levels"],
+  "properties": {
+    "packVersion": { "type": "string" },
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "levels": {
+      "type": "array", "minItems": 6, "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "cefr", "vocabPackId", "annotation", "meaning"],
+        "properties": {
+          "id": { "enum": ["L0", "L1", "L2", "L3", "L4", "L5"] },
+          "name": { "type": "string" },
+          "cefr": { "type": "string" },
+          "vocabPackId": { "type": "string" },
+          "recommendedSources": { "type": "array", "items": { "type": "string" } },
+          "annotation": {
+            "type": "object",
+            "required": ["wordsPerParagraph", "sentencesPerArticle", "densityScale"],
+            "properties": {
+              "wordsPerParagraph": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "integer" } },
+              "sentencesPerArticle": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "integer" } },
+              "densityScale": {
+                "type": "object",
+                "required": ["light", "standard", "strong"],
+                "properties": {
+                  "light": { "type": "number", "const": 0.6 },
+                  "standard": { "type": "number", "const": 1.0 },
+                  "strong": { "type": "number", "const": 1.4 }
+                }
+              },
+              "maxSameWordPerPage": { "type": "integer", "default": 2 },
+              "maxInLibraryPerParagraph": { "type": "integer", "default": 5 },
+              "shortArticleWords": { "type": "integer", "default": 150 },
+              "shortArticleLimit": { "type": "integer", "default": 5 }
+            }
+          },
+          "meaning": {
+            "type": "object",
+            "required": ["granularity", "maxZhChars"],
+            "properties": {
+              "granularity": { "enum": ["short_zh", "short_zh_ipa", "short_zh_ipa_pos", "zh_en_pos", "en_first"] },
+              "maxZhChars": { "type": "integer", "default": 20 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

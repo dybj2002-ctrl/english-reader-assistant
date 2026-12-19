@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "contract": "POST /v1/ai/word-meanings — 统一 AI 失败契约 docs/02 §5.3",
+    "httpStatus": 200,
+    "businessStatus": "degraded",
+    "errorCode": "ER-1011",
+    "retryable": false,
+    "note": "未配置 AI：HTTP 200 + status=degraded，扩展不得自动重试"
+  },
+  "request": { "level": "L2", "items": [{ "lemma": "subsidy", "kind": "word", "pos": "n", "context": "…a subsidy scheme…" }] },
+  "response": {
+    "ok": true,
+    "data": { "status": "degraded", "errorCode": "ER-1011", "retryable": false, "items": [], "dailyRemaining": 0, "message": "未配置 AI 模型" }
+  }
+}

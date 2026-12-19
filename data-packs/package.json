@@ -1,0 +1,10 @@
+{
+  "name": "@er/data-packs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node ../../scripts/build-packs.mjs",
+    "typecheck": "node -e \"console.log('data-packs: no ts')\""
+  }
+}

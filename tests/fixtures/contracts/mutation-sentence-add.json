@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "contract": "POST /v1/mutations — docs/02 §5.3",
+    "op": "sentence.add",
+    "httpStatus": 200,
+    "source": "desktop/src-tauri/src/services.rs::add_sentence",
+    "note": "按 norm_hash 去重；structure 为 null 时 structureStatus 取 payload 字段，默认 none"
+  },
+  "request": {
+    "clientId": "c_7f3a1b2e",
+    "mutations": [
+      {
+        "mutationId": "c2b1e0f7-1234-4f0a-9f0e-1a2b3c4d5e6f",
+        "op": "sentence.add",
+        "capturedAt": "2026-12-17T21:06:44+08:00",
+        "payload": {
+          "text": "Had the bill passed, companies would have had to disclose more data.",
+          "translation": "如果法案通过，公司将不得不披露更多数据。",
+          "translationSource": "google-gtx",
+          "translationLang": "zh-CN",
+          "prevSentence": "Regulators said the new rules would increase scrutiny of large platforms.",
+          "level": "L2",
+          "structure": {
+            "spine": "companies would have had to disclose more data",
+            "clauses": [{ "type": "conditional_inversion", "text": "Had the bill passed", "note": "省略 if 的虚拟条件倒装" }],
+            "modifiers": [],
+            "notes": ["Had the bill passed = If the bill had passed"],
+            "tags": ["inversion", "subjunctive"]
+          },
+          "structureStatus": "done",
+          "source": { "url": "https://example.org/sites/new-yorker.html", "title": "New Yorker sample", "siteDomain": "newyorker.com" }
+        }
+      }
+    ]
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "results": [
+        {
+          "mutationId": "c2b1e0f7-1234-4f0a-9f0e-1a2b3c4d5e6f",
+          "ok": true,
+          "code": "ER-0000",
+          "data": { "itemId": 86, "wasCreated": true, "deduped": false, "structureStatus": "done" }
+        }
+      ]
+    }
+  }
+}

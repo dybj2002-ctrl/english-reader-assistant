@@ -1,0 +1,33 @@
+{
+  "steps": [1, 2, 4, 7, 15, 30, 60, 120],
+  "speedFactor": { "faster": 0.7, "normal": 1.0, "slower": 1.3 },
+  "hardFactor": 0.5,
+  "againRevert": "toFirst",
+  "maxLoopsPerDay": 1,
+  "mastery": { "stepWeight": 12, "goodWeight": 8, "forgetWeight": 10, "masteredAt": 80 },
+  "masteredMinConsecutiveGood": 3,
+  "masteredProbeDays": [30, 90, 180],
+  "masteredProbeMinDays": 7,
+  "masteredProbesPerDay": 5,
+  "quotas": { "newWords": 15, "reviewWords": 80, "newSentences": 3, "reviewSentences": 10 },
+  "limits": {
+    "examplesPerWord": 20,
+    "outboxCap": 2000,
+    "aiWordsPerRequest": 20,
+    "aiDailyRequests": 300,
+    "aiTimeoutMs": 20000,
+    "trashRetentionDays": 30,
+    "translationCacheTtlDays": 30,
+    "translationCacheMaxBytes": 52428800
+  },
+  "ai": {
+    "temperatureWordMeaning": 0.2,
+    "temperatureStructure": 0.3,
+    "maxTokensWordMeaning": 800,
+    "maxTokensStructure": 1200,
+    "wordMeaningTimeoutMs": 12000,
+    "structureTimeoutMs": 20000,
+    "retry": 2,
+    "wordCacheTtlDays": 90
+  }
+}

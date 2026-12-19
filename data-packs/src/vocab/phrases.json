@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "packVersion": "2026.1",
+    "count": 30,
+    "sources": [
+      {
+        "name": "ECDICT（样例占位）",
+        "license": "MIT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      },
+      {
+        "name": "自建分级词表（样例占位）",
+        "license": "Project-Owned",
+        "url": "https://example.invalid/self-built"
+      }
+    ]
+  },
+  "entries": {
+    "red tape": {
+      "band": 4,
+      "meaningZh": "繁文缛节",
+      "pos": "n."
+    },
+    "at odds with": {
+      "band": 4,
+      "meaningZh": "与……不一致；有分歧",
+      "pos": "phr."
+    },
+    "in the wake of": {
+      "band": 4,
+      "meaningZh": "紧随……之后；随着",
+      "pos": "phr."
+    },
+    "cut through": {
+      "band": 3,
+      "meaningZh": "绕过；简化",
+      "pos": "phr."
+    },
+    "draw criticism": {
+      "band": 3,
+      "meaningZh": "招致批评",
+      "pos": "phr."
+    },
+    "in terms of": {
+      "band": 2,
+      "meaningZh": "就……而言",
+      "pos": "phr."
+    },
+    "as a result": {
+      "band": 2,
+      "meaningZh": "因此；结果",
+      "pos": "phr."
+    },
+    "take into account": {
+      "band": 3,
+      "meaningZh": "考虑到",
+      "pos": "phr."
+    },
+    "in light of": {
+      "band": 3,
+      "meaningZh": "鉴于；根据",
+      "pos": "phr."
+    },
+    "on the verge of": {
+      "band": 4,
+      "meaningZh": "濒临；接近于",
+      "pos": "phr."
+    },
+    "come to terms with": {
+      "band": 4,
+      "meaningZh": "接受；达成协议",
+      "pos": "phr."
+    },
+    "play a role": {
+      "band": 2,
+      "meaningZh": "发挥作用",
+      "pos": "phr."
+    },
+    "call for": {
+      "band": 2,
+      "meaningZh": "呼吁；要求",
+      "pos": "phr."
+    },
+    "stem from": {
+      "band": 3,
+      "meaningZh": "源于；由……引起",
+      "pos": "phr."
+    },
+    "account for": {
+      "band": 2,
+      "meaningZh": "解释；占比",
+      "pos": "phr."
+    },
+    "bring about": {
+      "band": 2,
+      "meaningZh": "带来；导致",
+      "pos": "phr."
+    },
+    "carry out": {
+      "band": 2,
+      "meaningZh": "执行；实施",
+      "pos": "phr."
+    },
+    "in the long run": {
+      "band": 2,
+      "meaningZh": "从长远看",
+      "pos": "phr."
+    },
+    "by and large": {
+      "band": 3,
+      "meaningZh": "总的来说",
+      "pos": "phr."
+    },
+    "at stake": {
+      "band": 3,
+      "meaningZh": "处于危险中；利害攸关",
+      "pos": "phr."
+    },
+    "bear in mind": {
+      "band": 2,
+      "meaningZh": "记住；考虑到",
+      "pos": "phr."
+    },
+    "in the face of": {
+      "band": 3,
+      "meaningZh": "面对；不顾",
+      "pos": "phr."
+    },
+    "on behalf of": {
+      "band": 3,
+      "meaningZh": "代表；为了",
+      "pos": "phr."
+    },
+    "rule out": {
+      "band": 2,
+      "meaningZh": "排除；否决",
+      "pos": "phr."
+    },
+    "phase out": {
+      "band": 4,
+      "meaningZh": "逐步淘汰",
+      "pos": "phr."
+    },
+    "roll out": {
+      "band": 3,
+      "meaningZh": "推出；铺开",
+      "pos": "phr."
+    },
+    "scale back": {
+      "band": 4,
+      "meaningZh": "缩减；削减",
+      "pos": "phr."
+    },
+    "ahead of": {
+      "band": 2,
+      "meaningZh": "在……之前；领先",
+      "pos": "phr."
+    },
+    "subject to": {
+      "band": 3,
+      "meaningZh": "受制于；取决于",
+      "pos": "phr."
+    },
+    "in response to": {
+      "band": 2,
+      "meaningZh": "回应；作为对……的反应",
+      "pos": "phr."
+    }
+  }
+}

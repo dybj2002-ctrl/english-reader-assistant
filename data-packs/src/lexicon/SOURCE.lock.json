@@ -1,0 +1,126 @@
+{
+  "packVersion": "2026.1",
+  "source": "ECDICT",
+  "license": "MIT",
+  "url": "https://raw.githubusercontent.com/skywind3000/ECDICT/master/ecdict.csv",
+  "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+  "stats": {
+    "headwords": 30000,
+    "aliases": 5000,
+    "totalBytes": 3972698,
+    "gzipBytes": 857023,
+    "shardsTotal": 26
+  },
+  "shards": {
+    "a": {
+      "bytes": 245691,
+      "sha256": "58f78b854bb9799aa1cb1eac364218687243484397d6308edd092955875ea3fa"
+    },
+    "b": {
+      "bytes": 217177,
+      "sha256": "6cd16b61a163cd25c79e1383e4ce540d692d73e13a78aecac6b9111d18162181"
+    },
+    "c": {
+      "bytes": 396328,
+      "sha256": "7a32071109aaaf8a69371dabad126a42981352d01b8edf72542ed2b71e81c107"
+    },
+    "d": {
+      "bytes": 239417,
+      "sha256": "e8eb19b562ee053fbdade6be028cc50a703b8403d00654c712b8faf53b30ca0e"
+    },
+    "e": {
+      "bytes": 175414,
+      "sha256": "9be35db49f3b4fcd2da4b867d6a3b8c433384e190d3ad8854620ab9a3e0b7c79"
+    },
+    "f": {
+      "bytes": 180841,
+      "sha256": "f112b4fd7f3838b24155546bacc88ca21a490b9ebb54980871e99ede7b745ea9"
+    },
+    "g": {
+      "bytes": 123778,
+      "sha256": "550e5f3d4b518ab23ffae3ef06ecdf4d810f95936fd51262aaf8a9d733204ffd"
+    },
+    "h": {
+      "bytes": 145792,
+      "sha256": "b458c5bba6d598a42904328e01af47c56737daa99148107684fca08b1b74462d"
+    },
+    "i": {
+      "bytes": 180090,
+      "sha256": "dcada5af6ed6f4b02a6ef034e8dd23ce7221b40d5fbf27e69caf8a90661b4732"
+    },
+    "j": {
+      "bytes": 38614,
+      "sha256": "447d996becba4dca84e011e5992942bf3a289b7967b2fca5d88f38d839b6408d"
+    },
+    "k": {
+      "bytes": 30159,
+      "sha256": "f9bce0a9d7997638c9c3563f34ba7efb4c0517c5cfe5fe8f237e7452f940b094"
+    },
+    "l": {
+      "bytes": 125880,
+      "sha256": "265ed2c6532de48b29e6e87dd2bd545f86323322a41cceaa0db5a8a1c25a68c4"
+    },
+    "m": {
+      "bytes": 208749,
+      "sha256": "f3614f9911298c8b27f722985b2df1bc925ea01f0647996dbbde669dda37a783"
+    },
+    "n": {
+      "bytes": 76460,
+      "sha256": "7b9a51b9a61e7a89dc280a59d94327744d00b8777b88a3ca0c0384fa680f9121"
+    },
+    "o": {
+      "bytes": 97486,
+      "sha256": "a110b33c8060a131af8391a573715183d05535a1f3e818224bdce8bfbfc98499"
+    },
+    "p": {
+      "bytes": 329100,
+      "sha256": "665dbb43752d80863079cd58fd4341d24c9c50b27cf27246ad03a2a5248e58d1"
+    },
+    "q": {
+      "bytes": 17495,
+      "sha256": "af3e0cd5f66eedaa64af40056375ed90d85a08c81fbfca7d426a79a5a5a4a7f9"
+    },
+    "r": {
+      "bytes": 232682,
+      "sha256": "fea9278176c9f23a60c311c1e61009a48bff69e7dc1347cd09f93e713931b5b9"
+    },
+    "s": {
+      "bytes": 409398,
+      "sha256": "5e35770f0106c0a2e7d02889cf5b27d6cd0aa85784c87e15cab4d19943647495"
+    },
+    "t": {
+      "bytes": 200215,
+      "sha256": "c68b8012d51608775eeddce7ec6908e085fe174ea93157a1048bba58ecf2f6b7"
+    },
+    "u": {
+      "bytes": 114689,
+      "sha256": "0e6515abf22bc9692916ad8c7a8991179cfbedf262c88562aec9bc0a566784b1"
+    },
+    "v": {
+      "bytes": 60580,
+      "sha256": "eb3deda55a22fc7fb87916e9bf8f82aefcbb81337341b1e3e953bdb226bc1322"
+    },
+    "w": {
+      "bytes": 106433,
+      "sha256": "1bb8eca079c5e2f1dab4bb43e9f82cede571a6b31b10f659d3f47656505c0720"
+    },
+    "x": {
+      "bytes": 1624,
+      "sha256": "09cdc1dca9d066ab87de4802b96f018b8c12bbdca40fa2f5122067e2ca34660e"
+    },
+    "y": {
+      "bytes": 12235,
+      "sha256": "79437135d4914d7e4d270eceb882df1b1efbe2199b9473b6f1a5a60b66db4ca6"
+    },
+    "z": {
+      "bytes": 6371,
+      "sha256": "e94871d453561699aba69b76e8ab53daa5b5b536811d66839ac8d2d94afc5fd2"
+    }
+  },
+  "generatedAt": "2026-12-18T08:32:45.106Z",
+  "commitDate": "2026-11-02T07:58:21Z",
+  "notes": "master 分支固定 commit；sha256/bytes 由 scripts/fetch-ecdict.mjs 下载后回填；stats/shards 由 scripts/gen-lexicon.mjs 生成后回填。源 CSV（约 66MB）仅存本地 .tmp/ecdict/，不入仓库。",
+  "bytes": 66009548,
+  "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+  "fetchedAt": "2026-12-18T08:29:32.273Z"
+}

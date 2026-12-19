@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "contract": "Tauri command rate_item — desktop/src-tauri/src/commands.rs::rate_item → services::rate_item",
+    "compatOp": "review.rate",
+    "supportedMutationOp": false,
+    "httpStatus": null,
+    "note": "任务书把 review.rate 列为 mutation 第五类；实际代码中评分走 Tauri 命令 rate_item，不是 POST /v1/mutations 的 op。compatOp 仅作文档别名，契约测试断言它不在 MutationOp 中，避免误报已实现。"
+  },
+  "request": {
+    "command": "rate_item",
+    "arguments": { "itemId": 1284, "rating": "good", "queue": "new", "sessionId": "s-20261217-001", "elapsedMs": 4200 }
+  },
+  "response": {
+    "itemId": 1284,
+    "next": { "itemId": 1284, "state": "learning", "stepIndex": 1, "dueDay": "2026-12-18", "mastery": 20 },
+    "loopToday": false,
+    "stubbornChanged": false,
+    "countsForAccuracy": true,
+    "skipped": false,
+    "nextCursor": 2,
+    "sessionCompleted": false,
+    "quota": { "newWords": { "done": 1, "quota": 15 } },
+    "snapshotSeq": 10483
+  },
+  "firstLearningSequence": {
+    "note": "AC-15.1：new+good 连续三次 → +1d / +2d / +4d（tests/fixtures/scheduler-cases.json A1/A2/A3）",
+    "dueDays": ["2026-12-18", "2026-12-20", "2026-12-24"]
+  },
+  "masteredProbeDays": [30, 90, 180]
+}

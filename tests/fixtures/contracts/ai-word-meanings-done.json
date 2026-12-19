@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "contract": "POST /v1/ai/word-meanings — docs/02 §5.3 / §9.3",
+    "httpStatus": 200,
+    "businessStatus": "done",
+    "note": "业务成功样例；retryable 不适用"
+  },
+  "request": {
+    "level": "L2",
+    "items": [
+      { "lemma": "red tape", "kind": "phrase", "pos": null, "context": "…cut through red tape…" },
+      { "lemma": "distort", "kind": "word", "pos": "v", "context": "…it distorts markets." }
+    ]
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "status": "done",
+      "items": [
+        { "lemma": "red tape", "ipa": "/ˌred ˈteɪp/", "pos": "n.", "meaningZh": "繁文缛节", "confidence": 0.92 },
+        { "lemma": "distort", "ipa": "/dɪˈstɔːt/", "pos": "v.", "meaningZh": "扭曲；使失真", "confidence": 0.95 }
+      ],
+      "cached": 1,
+      "usedRequests": 1,
+      "dailyRemaining": 298
+    }
+  }
+}

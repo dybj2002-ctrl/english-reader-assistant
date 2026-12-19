@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "id": "N1",
+      "input": "  Hello   World.  ",
+      "normalized": "hello world.",
+      "sha256": "7ddb227315f423250fc67f3be69c544628dffe41752af91c50ae0a9c49faeb87"
+    },
+    {
+      "id": "N2",
+      "input": "“Don’t” — it’s fine.",
+      "normalized": "\"don't\" - it's fine.",
+      "sha256": "94a4b6592947968d40f8e304714c2d28ceec44837b43c8124ae231bf3bf57642"
+    },
+    {
+      "id": "N3",
+      "input": "ＡＢＣ１２３！",
+      "normalized": "abc123!",
+      "sha256": "033b83d92431548e13424903c235a9922af56dd34d53c9b72b37cf158489213e"
+    },
+    {
+      "id": "N4",
+      "input": "The U.S. economy grew.\n\nNext line.",
+      "normalized": "the u.s. economy grew. next line.",
+      "sha256": "234b7d1e4d353113e25df0f36fbb316443f8186157b5ed178dde3f3bd17a0046"
+    },
+    {
+      "id": "N5",
+      "input": "Em—dash–test",
+      "normalized": "em-dash-test",
+      "sha256": "c1b6f7c2f48e74ef97aef91435b6c245031ca07c95fc62bc78f8e1d52c016fbd"
+    },
+    {
+      "id": "N6",
+      "input": "Café société",
+      "normalized": "café société",
+      "sha256": "5f494e09b3bb6630cc078d097f313cbe81751c017391cba73ff6df99cac71e38"
+    },
+    {
+      "id": "N7",
+      "input": "A　B",
+      "normalized": "a b",
+      "sha256": "c8687a08aa5d6ed2044328fa6a697ab8e96dc34291e8c2034ae8c38e6fcc6d65"
+    }
+  ]
+}

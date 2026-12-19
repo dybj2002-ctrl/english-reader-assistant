@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "contract": "POST /v1/mutations — docs/02 §5.3",
+    "op": "example.append",
+    "aliasRequestedAs": "word.appendExample",
+    "httpStatus": 200,
+    "source": "desktop/src-tauri/src/services.rs::append_example",
+    "note": "任务书写作 word.appendExample；代码与共享契约中的真实 op 名为 example.append（02 §5.3 / MutationOp），本 fixture 以真实 op 为准"
+  },
+  "request": {
+    "clientId": "c_7f3a1b2e",
+    "mutations": [
+      {
+        "mutationId": "b1a0d4e8-1234-4f0a-9f0e-1a2b3c4d5e6f",
+        "op": "example.append",
+        "capturedAt": "2026-12-17T21:05:02+08:00",
+        "payload": {
+          "lemma": "subsidy",
+          "kind": "word",
+          "example": {
+            "sentenceText": "Critics argue that the scheme distorts competition rather than fixing it.",
+            "highlightSurface": "scheme",
+            "highlightStart": 19,
+            "highlightLen": 6,
+            "isTruncated": false
+          },
+          "source": { "url": "https://example.org/sites/bbc.html", "title": "BBC sample", "siteDomain": "bbc.com" }
+        }
+      }
+    ]
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "results": [
+        {
+          "mutationId": "b1a0d4e8-1234-4f0a-9f0e-1a2b3c4d5e6f",
+          "ok": true,
+          "code": "ER-0000",
+          "data": { "itemId": 1284, "exampleAdded": true, "exampleId": 92, "deduped": false, "exampleCount": 2, "visibleExampleCount": 2 }
+        }
+      ]
+    }
+  }
+}

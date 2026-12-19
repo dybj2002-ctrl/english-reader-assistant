@@ -1,0 +1,186 @@
+{
+  "_meta": {
+    "contract": "docs/02 §7.3 B / PRD AC-09.1 / AC-09.3 / AC-09.4 / AC-09.5",
+    "level": "L2",
+    "note": "Synthetic article text (no copyrighted site content). perDensity is generated once via ER_UPDATE_GOLDEN=1 then frozen for regression.",
+    "sourceFiles": [
+      "extension/src/engine/density.ts",
+      "extension/src/engine/score.ts",
+      "extension/src/engine/annotate.ts"
+    ]
+  },
+  "l2Limits": {
+    "light": {
+      "upper": 5,
+      "lower": 3,
+      "hardCap": 10,
+      "scale": 0.6
+    },
+    "standard": {
+      "upper": 8,
+      "lower": 3,
+      "hardCap": 10,
+      "scale": 1
+    },
+    "strong": {
+      "upper": 10,
+      "lower": 3,
+      "hardCap": 10,
+      "scale": 1.4
+    }
+  },
+  "candidateSelection": {
+    "candidates": [
+      {
+        "lemma": "alpha",
+        "kind": "word",
+        "score": 0.5,
+        "start": 0,
+        "tokenStart": 0,
+        "tokenEnd": 0
+      },
+      {
+        "lemma": "alpha",
+        "kind": "word",
+        "score": 0.5,
+        "start": 6,
+        "tokenStart": 1,
+        "tokenEnd": 1
+      },
+      {
+        "lemma": "alpha",
+        "kind": "word",
+        "score": 0.5,
+        "start": 12,
+        "tokenStart": 3,
+        "tokenEnd": 3
+      },
+      {
+        "lemma": "alpha",
+        "kind": "word",
+        "score": 0.5,
+        "start": 18,
+        "tokenStart": 5,
+        "tokenEnd": 5
+      },
+      {
+        "lemma": "beta",
+        "kind": "word",
+        "score": 0.5,
+        "start": 24,
+        "tokenStart": 2,
+        "tokenEnd": 2
+      },
+      {
+        "lemma": "gamma",
+        "kind": "word",
+        "score": 0.5,
+        "start": 30,
+        "tokenStart": 6,
+        "tokenEnd": 6
+      }
+    ],
+    "upper": 3,
+    "lower": 3,
+    "paragraphWordCount": 80,
+    "pageCounts": {},
+    "maxSameWordPerPage": 2,
+    "expectedLemmas": [
+      "alpha",
+      "alpha",
+      "gamma"
+    ],
+    "expectedPageCounts": {
+      "alpha": 2,
+      "gamma": 1
+    }
+  },
+  "article": {
+    "text": "The government said the new subsidy scheme would help companies offset rising costs, but critics argue that the subsidy distorts competition and rewards firms that would have invested anyway. Regulators reviewed the proposal for months and found that compliance costs were higher than expected. Several economists said the incentive was ambiguous, and that the threshold for approval was too low to protect consumers. In a statement, the agency said red tape had been reduced and that transparency would improve. Industry groups welcomed the decision, noting that infrastructure spending had been stagnant for a decade. They also warned that volatility in energy markets could mitigate some of the gains. A senior official said the scheme was resilient, because it allowed discretion when conditions changed. Others were less convinced, arguing that the distortion would persist and that scrutiny should be stronger. On balance, the reform may work, but only if the government publishes clear data every year and regulators publish their findings. The subsidy is not a permanent solution, and the incentive should be reviewed again when the market stabilises. Companies say the compliance burden is manageable, but smaller firms disagree. The agency promised that the threshold would be raised and that ambiguous clauses would be rewritten. Analysts said the distortion was modest, and that red tape had fallen. The plan remains controversial, but the government insists it is necessary.",
+    "known": [
+      "government",
+      "company",
+      "companies",
+      "market",
+      "markets",
+      "cost",
+      "costs",
+      "year",
+      "years",
+      "plan",
+      "agency",
+      "firm",
+      "firms",
+      "data"
+    ],
+    "perDensity": {
+      "light": {
+        "newCount": 5,
+        "lemmas": [
+          "competition",
+          "proposal",
+          "several",
+          "incentive",
+          "controversial"
+        ],
+        "surfaces": [
+          "competition",
+          "proposal",
+          "Several",
+          "incentive",
+          "controversial"
+        ]
+      },
+      "standard": {
+        "newCount": 8,
+        "lemmas": [
+          "competition",
+          "proposal",
+          "several",
+          "incentive",
+          "approval",
+          "statement",
+          "decision",
+          "controversial"
+        ],
+        "surfaces": [
+          "competition",
+          "proposal",
+          "Several",
+          "incentive",
+          "approval",
+          "statement",
+          "decision",
+          "controversial"
+        ]
+      },
+      "strong": {
+        "newCount": 10,
+        "lemmas": [
+          "competition",
+          "proposal",
+          "several",
+          "incentive",
+          "approval",
+          "statement",
+          "decision",
+          "volatility",
+          "official",
+          "controversial"
+        ],
+        "surfaces": [
+          "competition",
+          "proposal",
+          "Several",
+          "incentive",
+          "approval",
+          "statement",
+          "decision",
+          "volatility",
+          "official",
+          "controversial"
+        ]
+      }
+    }
+  }
+}

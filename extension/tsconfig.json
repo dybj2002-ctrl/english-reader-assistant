@@ -1,0 +1,17 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "declaration": false,
+    "composite": false,
+    "noEmit": true,
+    "baseUrl": ".",
+    "types": ["chrome"],
+    "paths": {
+      "@/*": ["./*"],
+      "@er/shared": ["../packages/shared/src/index.ts"]
+    }
+  },
+  "include": ["entrypoints/**/*.ts", "entrypoints/**/*.tsx", "src/**/*.ts", "src/**/*.tsx", ".wxt/wxt.d.ts"],
+  "exclude": ["node_modules", ".output"]
+}

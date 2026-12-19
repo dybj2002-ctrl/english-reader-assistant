@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "er.pack.rules",
+  "title": "RulesPack",
+  "type": "object",
+  "required": ["steps", "mastery", "masteredProbeDays", "quotas"],
+  "properties": {
+    "steps": { "type": "array", "minItems": 3, "items": { "type": "integer", "minimum": 1 } },
+    "speedFactor": { "type": "object", "required": ["faster", "normal", "slower"] },
+    "hardFactor": { "type": "number" },
+    "againRevert": { "enum": ["toFirst", "halved"] },
+    "maxLoopsPerDay": { "type": "integer" },
+    "mastery": { "type": "object", "required": ["stepWeight", "goodWeight", "forgetWeight", "masteredAt"] },
+    "masteredMinConsecutiveGood": { "type": "integer" },
+    "masteredProbeDays": { "type": "array", "items": { "type": "integer" } },
+    "masteredProbeMinDays": { "type": "integer" },
+    "masteredProbesPerDay": { "type": "integer" },
+    "quotas": { "type": "object", "required": ["newWords", "reviewWords", "newSentences", "reviewSentences"] }
+  }
+}

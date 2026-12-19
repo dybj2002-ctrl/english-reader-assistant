@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "er.pack.translationChannels",
+  "title": "TranslationChannelsPack",
+  "type": "object",
+  "required": ["channels", "defaultOrder", "retry", "breaker", "batch", "cache"],
+  "properties": {
+    "channels": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "displayName", "type", "endpoint", "method", "maxCharsPerRequest", "maxItemsPerRequest", "timeoutMs"],
+        "properties": {
+          "id": { "type": "string" },
+          "displayName": { "type": "string" },
+          "type": { "enum": ["google-gtx", "ms-edge-free"] },
+          "endpoint": { "type": "string" },
+          "authEndpoint": { "type": "string" },
+          "method": { "enum": ["GET", "POST"] },
+          "enabled": { "type": "boolean" },
+          "priority": { "type": "integer" },
+          "tokenTtlMs": { "type": "integer" },
+          "maxCharsPerRequest": { "type": "integer" },
+          "maxItemsPerRequest": { "type": "integer" },
+          "timeoutMs": { "type": "integer" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "defaultOrder": { "type": "array", "items": { "type": "string" } },
+    "retry": { "type": "object", "required": ["maxRetries", "backoffMs", "maxBackoffMs"] },
+    "breaker": { "type": "object", "required": ["initialCooldownSec", "maxCooldownSec", "multiplier"] },
+    "rate": { "type": "object", "required": ["maxPerDomain", "maxGlobal", "minIntervalMs"] },
+    "batch": { "type": "object", "required": ["maxItems", "maxChars"] },
+    "cache": { "type": "object", "required": ["ttlDays", "maxEntries", "maxBytes", "evictToRatio"] }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "contract": "POST /v1/mutations — docs/02 §5.3; packages/shared/src/api.ts MutationEnvelope",
+    "op": "word.add",
+    "httpStatus": 200,
+    "source": "desktop/src-tauri/src/services.rs::add_word",
+    "note": "一次性写入词条 + 例句；重复 mutationId 回放 mutation_log.result_json"
+  },
+  "request": {
+    "clientId": "c_7f3a1b2e",
+    "mutations": [
+      {
+        "mutationId": "9f1c4d2a-6c33-4f0a-9f0e-1a2b3c4d5e6f",
+        "op": "word.add",
+        "capturedAt": "2026-12-17T21:02:11+08:00",
+        "payload": {
+          "lemma": "subsidy",
+          "surface": "subsidies",
+          "kind": "word",
+          "level": "L2",
+          "concept": { "phonetic": "/ˈsʌbsədi/", "pos": "n.", "meaningZh": "补贴；补助金", "meaningSource": "data_pack" },
+          "example": {
+            "sentenceText": "The government introduced a subsidy to help firms offset rising energy costs.",
+            "highlightSurface": "subsidy",
+            "highlightStart": 28,
+            "highlightLen": 7,
+            "isTruncated": false,
+            "prevSentence": null
+          },
+          "source": { "url": "https://example.org/sites/economist.html", "title": "Economist sample", "siteDomain": "economist.com" }
+        }
+      }
+    ]
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "results": [
+        {
+          "mutationId": "9f1c4d2a-6c33-4f0a-9f0e-1a2b3c4d5e6f",
+          "ok": true,
+          "code": "ER-0000",
+          "data": {
+            "itemId": 1284,
+            "wasCreated": true,
+            "exampleAdded": true,
+            "exampleId": 91,
+            "deduped": false,
+            "exampleCount": 1,
+            "visibleExampleCount": 1,
+            "meaningApplied": true
+          }
+        }
+      ]
+    }
+  },
+  "replay": {
+    "note": "同一 mutationId 再提交一次：结果一致、deduped 由用例断言，不产生第二条 words/examples",
+    "response": {
+      "ok": true,
+      "data": {
+        "results": [
+          {
+            "mutationId": "9f1c4d2a-6c33-4f0a-9f0e-1a2b3c4d5e6f",
+            "ok": true,
+            "code": "ER-0000",
+            "data": { "itemId": 1284, "wasCreated": true, "exampleAdded": true, "exampleId": 91, "deduped": true, "exampleCount": 1, "visibleExampleCount": 1, "meaningApplied": true }
+          }
+        ]
+      }
+    }
+  }
+}

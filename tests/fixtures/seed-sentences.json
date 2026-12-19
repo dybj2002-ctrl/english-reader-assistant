@@ -1,0 +1,305 @@
+{
+  "_meta": {
+    "generatedBy": "scripts/seed-fixtures.mjs",
+    "contract": "packages/shared/src/types.ts (SentenceEntry) + 001_init.sql (sentences/sources)",
+    "jsonFieldConvention": "camelCase (docs/03 §2.1)",
+    "dbColumns": {
+      "text": "sentences.text",
+      "translation": "sentences.translation",
+      "translationLang": "sentences.translation_lang",
+      "translationSource": "sentences.translation_source",
+      "structure": "sentences.structure_json",
+      "structureStatus": "sentences.structure_status",
+      "level": "sentences.level_at_capture",
+      "source": "sources.url/title/site_domain"
+    },
+    "note": "合成句子，避免复制真实站点正文；仅用于 DOM 注入/契约形状测试"
+  },
+  "sentences": [
+    {
+      "text": "The government introduced a subsidy to help firms offset rising energy costs.",
+      "translation": "政府推出补贴，帮助企业抵消不断上涨的能源成本。",
+      "translationLang": "zh-CN",
+      "translationSource": "google-gtx",
+      "prevSentence": null,
+      "level": "L2",
+      "structure": {
+        "spine": "The government introduced a subsidy",
+        "clauses": [],
+        "modifiers": [],
+        "notes": [],
+        "tags": []
+      },
+      "structureStatus": "none",
+      "source": {
+        "url": "https://example.org/sites/sequoia.html",
+        "title": "Sequoia Cap",
+        "siteDomain": "sequoia.com"
+      }
+    },
+    {
+      "text": "Critics argue that the scheme distorts competition rather than fixing it.",
+      "translation": "批评者认为该计划扭曲了竞争，而非解决问题。",
+      "translationLang": "zh-CN",
+      "translationSource": "manual",
+      "prevSentence": null,
+      "level": "L3",
+      "structure": {
+        "spine": "Critics argue that the scheme distorts competition",
+        "clauses": [],
+        "modifiers": [],
+        "notes": [],
+        "tags": []
+      },
+      "structureStatus": "none",
+      "source": {
+        "url": "https://example.org/sites/a16z.html",
+        "title": "a16z",
+        "siteDomain": "a16z.com"
+      }
+    },
+    {
+      "text": "Regulators said the new rules would increase scrutiny of large platforms.",
+      "translation": "监管者称新规将加强对大型平台的审查。",
+      "translationLang": "zh-CN",
+      "translationSource": "google-gtx",
+      "prevSentence": null,
+      "level": "L4",
+      "structure": {
+        "spine": "Regulators said the new rules would increase scrutiny",
+        "clauses": [],
+        "modifiers": [],
+        "notes": [],
+        "tags": []
+      },
+      "structureStatus": "none",
+      "source": {
+        "url": "https://example.org/sites/new-yorker.html",
+        "title": "New Yorker",
+        "siteDomain": "newyorker.com"
+      }
+    },
+    {
+      "text": "Had the bill passed, companies would have had to disclose more data.",
+      "translation": "如果法案通过，公司将不得不披露更多数据。",
+      "translationLang": "zh-CN",
+      "translationSource": "manual",
+      "prevSentence": null,
+      "level": "L2",
+      "structure": {
+        "spine": "companies would have had to disclose more data",
+        "clauses": [
+          {
+            "type": "conditional_inversion",
+            "text": "Had the bill passed",
+            "note": "省略 if 的虚拟条件倒装"
+          }
+        ],
+        "modifiers": [],
+        "notes": [
+          "倒装还原为 If 从句"
+        ],
+        "tags": [
+          "inversion",
+          "subjunctive"
+        ]
+      },
+      "structureStatus": "done",
+      "source": {
+        "url": "https://example.org/sites/bbc.html",
+        "title": "BBC",
+        "siteDomain": "bbc.com"
+      }
+    },
+    {
+      "text": "The policy remains ambiguous, and firms are waiting for clearer guidance.",
+      "translation": "该政策仍不明确，企业正等待更清晰的指引。",
+      "translationLang": "zh-CN",
+      "translationSource": "google-gtx",
+      "prevSentence": null,
+      "level": "L3",
+      "structure": {
+        "spine": "The policy remains ambiguous",
+        "clauses": [],
+        "modifiers": [],
+        "notes": [],
+        "tags": []
+      },
+      "structureStatus": "none",
+      "source": {
+        "url": "https://example.org/sites/economist.html",
+        "title": "Economist",
+        "siteDomain": "economist.com"
+      }
+    },
+    {
+      "text": "On balance, the reforms have improved transparency without adding red tape.",
+      "translation": "总的来说，这些改革提高了透明度，却没有增加繁文缛节。",
+      "translationLang": "zh-CN",
+      "translationSource": "manual",
+      "prevSentence": null,
+      "level": "L4",
+      "structure": {
+        "spine": "the reforms have improved transparency",
+        "clauses": [],
+        "modifiers": [],
+        "notes": [],
+        "tags": []
+      },
+      "structureStatus": "none",
+      "source": {
+        "url": "https://example.org/sites/vox.html",
+        "title": "Vox",
+        "siteDomain": "vox.com"
+      }
+    },
+    {
+      "text": "In the wake of the outage, the provider promised to strengthen its infrastructure.",
+      "translation": "故障之后，该供应商承诺加强其基础设施。",
+      "translationLang": "zh-CN",
+      "translationSource": "google-gtx",
+      "prevSentence": null,
+      "level": "L2",
+      "structure": {
+        "spine": "the provider promised to strengthen its infrastructure",
+        "clauses": [],
+        "modifiers": [],
+        "notes": [],
+        "tags": []
+      },
+      "structureStatus": "none",
+      "source": {
+        "url": "https://example.org/sites/sequoia.html",
+        "title": "Sequoia Cap",
+        "siteDomain": "sequoia.com"
+      }
+    },
+    {
+      "text": "Investors are watching volatility closely, but the market remains resilient.",
+      "translation": "投资者正密切关注波动性，但市场仍具韧性。",
+      "translationLang": "zh-CN",
+      "translationSource": "manual",
+      "prevSentence": null,
+      "level": "L3",
+      "structure": {
+        "spine": "the market remains resilient",
+        "clauses": [
+          {
+            "type": "conditional_inversion",
+            "text": "Investors are watching volatility closely",
+            "note": "省略 if 的虚拟条件倒装"
+          }
+        ],
+        "modifiers": [],
+        "notes": [
+          "倒装还原为 If 从句"
+        ],
+        "tags": [
+          "inversion",
+          "subjunctive"
+        ]
+      },
+      "structureStatus": "done",
+      "source": {
+        "url": "https://example.org/sites/a16z.html",
+        "title": "a16z",
+        "siteDomain": "a16z.com"
+      }
+    },
+    {
+      "text": "Because the threshold is low, even marginal changes can trigger a review.",
+      "translation": "由于门槛很低，即使是微小变化也会触发审查。",
+      "translationLang": "zh-CN",
+      "translationSource": "google-gtx",
+      "prevSentence": null,
+      "level": "L4",
+      "structure": {
+        "spine": "even marginal changes can trigger a review",
+        "clauses": [],
+        "modifiers": [],
+        "notes": [],
+        "tags": []
+      },
+      "structureStatus": "none",
+      "source": {
+        "url": "https://example.org/sites/new-yorker.html",
+        "title": "New Yorker",
+        "siteDomain": "newyorker.com"
+      }
+    },
+    {
+      "text": "The agency has discretion to decide whether a concession is accountable to voters.",
+      "translation": "该机构可酌情决定某项让步是否需向选民负责。",
+      "translationLang": "zh-CN",
+      "translationSource": "manual",
+      "prevSentence": null,
+      "level": "L2",
+      "structure": {
+        "spine": "The agency has discretion to decide",
+        "clauses": [],
+        "modifiers": [],
+        "notes": [],
+        "tags": []
+      },
+      "structureStatus": "none",
+      "source": {
+        "url": "https://example.org/sites/bbc.html",
+        "title": "BBC",
+        "siteDomain": "bbc.com"
+      }
+    },
+    {
+      "text": "Unless costs are mitigated quickly, the project could deteriorate into a crisis.",
+      "translation": "除非迅速降低成本，否则该项目可能恶化成危机。",
+      "translationLang": "zh-CN",
+      "translationSource": "google-gtx",
+      "prevSentence": null,
+      "level": "L3",
+      "structure": {
+        "spine": "the project could deteriorate into a crisis",
+        "clauses": [],
+        "modifiers": [],
+        "notes": [],
+        "tags": []
+      },
+      "structureStatus": "none",
+      "source": {
+        "url": "https://example.org/sites/economist.html",
+        "title": "Economist",
+        "siteDomain": "economist.com"
+      }
+    },
+    {
+      "text": "What looked plausible at first proved to be a proliferation of unverified claims.",
+      "translation": "起初看似合理的说法，后来被证明不过是大量未经证实的断言。",
+      "translationLang": "zh-CN",
+      "translationSource": "manual",
+      "prevSentence": null,
+      "level": "L4",
+      "structure": {
+        "spine": "What looked plausible at first",
+        "clauses": [
+          {
+            "type": "conditional_inversion",
+            "text": "What looked plausible at first proved to be a proliferation of unverified claims.",
+            "note": "省略 if 的虚拟条件倒装"
+          }
+        ],
+        "modifiers": [],
+        "notes": [
+          "倒装还原为 If 从句"
+        ],
+        "tags": [
+          "inversion",
+          "subjunctive"
+        ]
+      },
+      "structureStatus": "done",
+      "source": {
+        "url": "https://example.org/sites/vox.html",
+        "title": "Vox",
+        "siteDomain": "vox.com"
+      }
+    }
+  ]
+}

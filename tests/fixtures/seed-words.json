@@ -1,0 +1,327 @@
+{
+  "_meta": {
+    "generatedBy": "scripts/seed-fixtures.mjs",
+    "contract": "packages/shared/src/contracts/generated.ts (VocabPack.entries) + desktop/src-tauri/migrations/001_init.sql (words)",
+    "jsonFieldConvention": "camelCase (docs/03 §2.1)",
+    "dbColumns": {
+      "lemma": "words.lemma / words.lemma_lower",
+      "kind": "words.word_kind",
+      "phonetic": "words.phonetic",
+      "pos": "words.pos",
+      "meaning": "words.meaning_primary",
+      "meaningSource": "words.meaning_source",
+      "level": "words.level_at_capture",
+      "origin": "words.origin"
+    },
+    "vocabPackEntryMapping": {
+      "lemma": "entries key",
+      "phonetic": "ipa",
+      "pos": "pos",
+      "meaning": "meaningZh",
+      "meaningSource": "source"
+    },
+    "note": "合成样例，不来自真实文章；正式词表许可见 docs/compliance/vocab-licenses.md"
+  },
+  "words": [
+    {
+      "lemma": "subsidy",
+      "kind": "word",
+      "level": "L2",
+      "phonetic": "/ˈsʌbsədi/",
+      "pos": "n.",
+      "meaning": "补贴；补助金",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "distort",
+      "kind": "word",
+      "level": "L2",
+      "phonetic": "/dɪˈstɔːt/",
+      "pos": "v.",
+      "meaning": "扭曲；使失真",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "scrutiny",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/ˈskruːtəni/",
+      "pos": "n.",
+      "meaning": "仔细审查",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "subsidies",
+      "kind": "word",
+      "level": "L3",
+      "phonetic": "/ˈsʌbsədiz/",
+      "pos": "n.",
+      "meaning": "补贴（复数）",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "regulator",
+      "kind": "word",
+      "level": "L3",
+      "phonetic": "/ˈreɡjuleɪtə/",
+      "pos": "n.",
+      "meaning": "监管机构",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "compliance",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/kəmˈplaɪəns/",
+      "pos": "n.",
+      "meaning": "合规；遵从",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "ambiguous",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/æmˈbɪɡjuəs/",
+      "pos": "adj.",
+      "meaning": "模棱两可的",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "incentive",
+      "kind": "word",
+      "level": "L3",
+      "phonetic": "/ɪnˈsentɪv/",
+      "pos": "n.",
+      "meaning": "激励；动机",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "red tape",
+      "kind": "phrase",
+      "level": "L3",
+      "phonetic": "/ˌred ˈteɪp/",
+      "pos": "n.",
+      "meaning": "繁文缛节",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "take into account",
+      "kind": "phrase",
+      "level": "L2",
+      "phonetic": "/teɪk ˈɪntuː əˈkaʊnt/",
+      "pos": "phr.",
+      "meaning": "考虑到",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "precipitous",
+      "kind": "word",
+      "level": "L5",
+      "phonetic": "/prɪˈsɪpɪtəs/",
+      "pos": "adj.",
+      "meaning": "急剧的；陡峭的",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "ubiquitous",
+      "kind": "word",
+      "level": "L5",
+      "phonetic": "/juːˈbɪkwɪtəs/",
+      "pos": "adj.",
+      "meaning": "无处不在的",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "resilient",
+      "kind": "word",
+      "level": "L3",
+      "phonetic": "/rɪˈzɪliənt/",
+      "pos": "adj.",
+      "meaning": "有韧性的",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "threshold",
+      "kind": "word",
+      "level": "L3",
+      "phonetic": "/ˈθreʃhəʊld/",
+      "pos": "n.",
+      "meaning": "门槛；阈值",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "allocation",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/ˌæləˈkeɪʃn/",
+      "pos": "n.",
+      "meaning": "分配；配置",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "transparency",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/trænsˈpærənsi/",
+      "pos": "n.",
+      "meaning": "透明度",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "infrastructure",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/ˈɪnfrəstrʌktʃə/",
+      "pos": "n.",
+      "meaning": "基础设施",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "volatility",
+      "kind": "word",
+      "level": "L5",
+      "phonetic": "/ˌvɒləˈtɪləti/",
+      "pos": "n.",
+      "meaning": "波动性",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "marginal",
+      "kind": "word",
+      "level": "L3",
+      "phonetic": "/ˈmɑːdʒɪnl/",
+      "pos": "adj.",
+      "meaning": "边际的；微小的",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "concession",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/kənˈseʃn/",
+      "pos": "n.",
+      "meaning": "让步；特许",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "accountable",
+      "kind": "word",
+      "level": "L3",
+      "phonetic": "/əˈkaʊntəbl/",
+      "pos": "adj.",
+      "meaning": "负有责任的",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "deteriorate",
+      "kind": "word",
+      "level": "L5",
+      "phonetic": "/dɪˈtɪəriəreɪt/",
+      "pos": "v.",
+      "meaning": "恶化",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "plausible",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/ˈplɔːzəbl/",
+      "pos": "adj.",
+      "meaning": "看似合理的",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "proliferation",
+      "kind": "word",
+      "level": "L5",
+      "phonetic": "/prəˌlɪfəˈreɪʃn/",
+      "pos": "n.",
+      "meaning": "激增；扩散",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "mitigate",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "pos": "v.",
+      "meaning": "缓解；减轻",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "stagnant",
+      "kind": "word",
+      "level": "L4",
+      "phonetic": "/ˈstæɡnənt/",
+      "pos": "adj.",
+      "meaning": "停滞的",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "stringent",
+      "kind": "word",
+      "level": "L5",
+      "phonetic": "/ˈstrɪndʒənt/",
+      "pos": "adj.",
+      "meaning": "严格的",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "discretion",
+      "kind": "word",
+      "level": "L5",
+      "phonetic": "/dɪˈskreʃn/",
+      "pos": "n.",
+      "meaning": "酌情决定权",
+      "meaningSource": "data_pack",
+      "origin": "manual"
+    },
+    {
+      "lemma": "on balance",
+      "kind": "phrase",
+      "level": "L2",
+      "phonetic": "/ɒn ˈbæləns/",
+      "pos": "phr.",
+      "meaning": "总的来说",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    },
+    {
+      "lemma": "in the wake of",
+      "kind": "phrase",
+      "level": "L3",
+      "phonetic": "/ɪn ðə weɪk ɒv/",
+      "pos": "phr.",
+      "meaning": "紧随……之后",
+      "meaningSource": "data_pack",
+      "origin": "web"
+    }
+  ]
+}

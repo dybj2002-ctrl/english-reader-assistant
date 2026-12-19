@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "contract": "POST /v1/mutations — docs/02 §5.3 undo 语义",
+    "op": "undo",
+    "httpStatus": 200,
+    "source": "desktop/src-tauri/src/services.rs::undo_mutation",
+    "note": "撤销句柄 = mutationId；新建词/句 → 软删，追加例句 → 删除该例句；setting.set 的撤销当前返回 undone=noop（与 02 §5.3 的 ER-1009 有偏差，见验收报告已知问题）"
+  },
+  "request": {
+    "clientId": "c_7f3a1b2e",
+    "mutations": [
+      {
+        "mutationId": "e4d3a2b9-1234-4f0a-9f0e-1a2b3c4d5e6f",
+        "op": "undo",
+        "capturedAt": "2026-12-17T21:08:00+08:00",
+        "payload": { "targetMutationId": "b1a0d4e8-1234-4f0a-9f0e-1a2b3c4d5e6f" }
+      }
+    ]
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "results": [
+        {
+          "mutationId": "e4d3a2b9-1234-4f0a-9f0e-1a2b3c4d5e6f",
+          "ok": true,
+          "code": "ER-0000",
+          "data": { "undone": "example", "itemId": 1284 }
+        }
+      ]
+    }
+  }
+}

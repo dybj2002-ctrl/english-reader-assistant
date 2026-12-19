@@ -1,0 +1,13 @@
+{
+  "long25": { "words": 25, "weight": 2 },
+  "long40": { "words": 40, "weight": 2 },
+  "clausesGte2": { "min": 2, "weight": 3 },
+  "parenthesis": { "weight": 2 },
+  "participle": { "weight": 2 },
+  "inversion": { "weight": 2 },
+  "ellipsis": { "weight": 1 },
+  "oovGte": { "min": 3, "weight": 2 },
+  "threshold": 5,
+  "minWords": 20,
+  "maxPerParagraph": 1
+}

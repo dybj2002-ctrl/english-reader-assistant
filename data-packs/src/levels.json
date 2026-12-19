@@ -1,0 +1,42 @@
+{
+  "packVersion": "2026.1",
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "id": "L0", "name": "基础重建", "cefr": "A2–B1", "vocabPackId": "vocab/known-L0.json",
+      "recommendedSources": ["learningenglish.voanews.com", "bbc.co.uk/learningenglish"],
+      "annotation": { "wordsPerParagraph": [5, 10], "sentencesPerArticle": [2, 3], "densityScale": { "light": 0.6, "standard": 1.0, "strong": 1.4 }, "maxSameWordPerPage": 2, "maxInLibraryPerParagraph": 5, "shortArticleWords": 150, "shortArticleLimit": 5 },
+      "meaning": { "granularity": "short_zh_ipa", "maxZhChars": 20 }
+    },
+    {
+      "id": "L1", "name": "四级", "cefr": "B1", "vocabPackId": "vocab/known-L1.json",
+      "recommendedSources": ["bbc.co.uk/learningenglish", "bbc.com", "vox.com"],
+      "annotation": { "wordsPerParagraph": [4, 9], "sentencesPerArticle": [2, 2], "densityScale": { "light": 0.6, "standard": 1.0, "strong": 1.4 }, "maxSameWordPerPage": 2, "maxInLibraryPerParagraph": 5, "shortArticleWords": 150, "shortArticleLimit": 5 },
+      "meaning": { "granularity": "short_zh_ipa", "maxZhChars": 20 }
+    },
+    {
+      "id": "L2", "name": "六级", "cefr": "B1+–B2", "vocabPackId": "vocab/known-L2.json",
+      "recommendedSources": ["bbc.com", "vox.com", "a16z.com", "sequoiacap.com"],
+      "annotation": { "wordsPerParagraph": [3, 8], "sentencesPerArticle": [1, 2], "densityScale": { "light": 0.6, "standard": 1.0, "strong": 1.4 }, "maxSameWordPerPage": 2, "maxInLibraryPerParagraph": 5, "shortArticleWords": 150, "shortArticleLimit": 5 },
+      "meaning": { "granularity": "short_zh_ipa_pos", "maxZhChars": 20 }
+    },
+    {
+      "id": "L3", "name": "外刊入门", "cefr": "B2", "vocabPackId": "vocab/known-L3.json",
+      "recommendedSources": ["bbc.com", "vox.com", "sequoiacap.com", "a16z.com", "economist.com"],
+      "annotation": { "wordsPerParagraph": [3, 7], "sentencesPerArticle": [1, 2], "densityScale": { "light": 0.6, "standard": 1.0, "strong": 1.4 }, "maxSameWordPerPage": 2, "maxInLibraryPerParagraph": 5, "shortArticleWords": 150, "shortArticleLimit": 5 },
+      "meaning": { "granularity": "short_zh_ipa_pos", "maxZhChars": 20 }
+    },
+    {
+      "id": "L4", "name": "外刊进阶", "cefr": "B2+–C1", "vocabPackId": "vocab/known-L4.json",
+      "recommendedSources": ["economist.com", "newyorker.com", "sequoiacap.com", "a16z.com"],
+      "annotation": { "wordsPerParagraph": [3, 6], "sentencesPerArticle": [1, 1], "densityScale": { "light": 0.6, "standard": 1.0, "strong": 1.4 }, "maxSameWordPerPage": 2, "maxInLibraryPerParagraph": 5, "shortArticleWords": 150, "shortArticleLimit": 5 },
+      "meaning": { "granularity": "en_first", "maxZhChars": 20 }
+    },
+    {
+      "id": "L5", "name": "高阶", "cefr": "C1–C2", "vocabPackId": "vocab/known-L5.json",
+      "recommendedSources": ["newyorker.com", "economist.com"],
+      "annotation": { "wordsPerParagraph": [2, 5], "sentencesPerArticle": [1, 1], "densityScale": { "light": 0.6, "standard": 1.0, "strong": 1.4 }, "maxSameWordPerPage": 2, "maxInLibraryPerParagraph": 5, "shortArticleWords": 150, "shortArticleLimit": 5 },
+      "meaning": { "granularity": "en_first", "maxZhChars": 20 }
+    }
+  ]
+}

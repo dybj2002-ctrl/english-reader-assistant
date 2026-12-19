@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "contract": "POST /v1/ai/sentence-structure — 统一 AI 失败契约 docs/02 §5.3 / §9.4",
+    "httpStatus": 200,
+    "businessStatus": "failed",
+    "errorCode": "ER-1014",
+    "retryable": true,
+    "note": "上游超时：HTTP 200 + status=failed + retryable=true → 扩展自动重试 1 次；仍失败则降级展示 rawText"
+  },
+  "request": {
+    "level": "L2",
+    "text": "Had the bill passed, it would have forced companies to disclose more data.",
+    "translation": "如果法案通过，它将强制公司披露更多数据。"
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "status": "failed",
+      "errorCode": "ER-1014",
+      "retryable": true,
+      "message": "AI 上游超时",
+      "structure": null,
+      "rawText": "Had the bill passed = If the bill had passed; it would have forced companies to disclose more data.",
+      "cached": false,
+      "dailyRemaining": 299
+    }
+  },
+  "otherBranches": [
+    { "errorCode": "ER-1012", "status": "degraded", "retryable": false, "scenario": "当日额度用尽" },
+    { "errorCode": "ER-1013", "status": "degraded", "retryable": true, "scenario": "上游返回结构不合约定且修复重试仍失败" }
+  ]
+}
